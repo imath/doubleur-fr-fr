@@ -1,9 +1,9 @@
 {
 	"name": "doubleur-fr-fr",
-	"version": "1.3.0",
+	"version": "1.4.0",
 	"description": "Doubleur french translation.",
 	"scripts": {
-		"i18n-json": "wp i18n make-json . --no-purge",
+		"i18n-json": "wp i18n make-json .",
 		"i18n-php": "wp i18n make-php ."
 	},
 	"repository": {
